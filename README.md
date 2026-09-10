@@ -1,5 +1,5 @@
 # About Teleport - 关于传送
-## v1.2.2 for MC1.21.11-26.2.x
+## v1.2.3 for MC1.21.11-26.3.x
 - [简体中文](#zh_cn)
 - [English](#en_us)
 
@@ -34,12 +34,12 @@
 ## en_us
 ### Feature List
 - Guide Book.
-- Spawn \(/trigger jkat.spawn\).
-- Warp \(/trigger jkat.warp\).
-- Home \(/trigger jkat.sethome & jkat.home\).
-- Random Teleport \(/trigger jkat.tpr\).
-- Back \(/trigger jkat.back\).
-- Player-to-player \(P2P\) \(/trigger jkat.tpa & jkat.tpahere\).
+- Spawn (/trigger jkat.spawn).
+- Warp (/trigger jkat.warp).
+- Home (/trigger jkat.sethome & jkat.home).
+- Random Teleport (/trigger jkat.tpr).
+- Back (/trigger jkat.back).
+- Player-to-player (P2P) (/trigger jkat.tpa & jkat.tpahere).
 - Vertical & Horizontal Lift.
 - Warp Pearl.
 
@@ -50,10 +50,10 @@ For admins, all of the above items can be freely configured!
 - Player: `/trigger jkat.guide`
 
 ### Notes
-- Install the datapack in `/saves/<world_folder>/datapacks/`.
-- In-game, use `/reload` or `/function #load`; if text appears, the installation is successful.
-- This datapack only supports the Overworld, The Nether, and The End dimensions.
-- When teleporting to a fixed point \(not random or P2P\), entities that are leashed or ridden can also be teleported.
+- Place the datapack in `/saves/<world_folder>/datapacks/`.
+- In-game, use `/reload` or `/function #load`; if text appears, the installation was successful.
+- This datapack only supports the Overworld, the Nether, and the End.
+- When teleporting to a fixed point (not random or P2P), leashed entities and entities being ridden can also be teleported.
 
 ### Source
 https://github.com/JesKi13567/AboutTeleport

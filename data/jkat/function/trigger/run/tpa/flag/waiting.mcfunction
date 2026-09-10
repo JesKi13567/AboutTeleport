@@ -9,9 +9,10 @@ tag @s remove jkat_tpa_self
 scoreboard players reset @s jkat.tpa
 scoreboard players reset @s jkat.tpahere
 
-function jkat:trigger/move/check
+execute as @s[scores={jkat.mode=8}] run function jkat:trigger/move/check
 execute as @s[scores={jkat.mode=0}] run return 0
 
-execute if score #tpa.flag jkat.int matches 1 run function jkat:trigger/run/tpa/flag/bool/accept
+execute if score #tpa.flag jkat.int matches 1 as @s[scores={jkat.mode=8}] run function jkat:trigger/run/tpa/flag/bool/tpa
+execute if score #tpa.flag jkat.int matches 1 as @s[scores={jkat.mode=9}] run function jkat:trigger/run/tpa/flag/bool/tpahere
 execute if score #tpa.flag jkat.int matches -1 run function jkat:trigger/run/tpa/flag/bool/deny
-execute as @s[scores={jkat.mode=8..9, jkat.tpa.flag.tp=0, jkat.wait.tpa=0}] run tellraw @s [{storage: "jk:at", nbt: "txt.jkat", interpret: true, color: "gold"}, {storage: "jk:at", nbt: "txt.tellraw.tpa.no_response", interpret: true}]
+execute as @s[scores={jkat.mode=8..9, jkat.wait.tpa=0}] run tellraw @s [{storage: "jk:at", nbt: "txt.jkat", interpret: true, color: "gold"}, {storage: "jk:at", nbt: "txt.tellraw.tpa.no_response", interpret: true}]

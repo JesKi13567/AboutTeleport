@@ -1,5 +1,3 @@
-scoreboard players set #home.flag jkat.int 1
-
 $execute as @s[scores={jkat.home.d.$(n)=0}] run data modify storage jk:at score.d set value "overworld"
 $execute as @s[scores={jkat.home.d.$(n)=-1}] run data modify storage jk:at score.d set value "the_nether"
 $execute as @s[scores={jkat.home.d.$(n)=1}] run data modify storage jk:at score.d set value "the_end"
