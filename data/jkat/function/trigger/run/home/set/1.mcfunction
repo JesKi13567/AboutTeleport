@@ -1,11 +1,11 @@
-$execute as @s[scores={jkat.home.d.$(n)=0}] run data modify storage jk:at score.d set value "overworld"
-$execute as @s[scores={jkat.home.d.$(n)=-1}] run data modify storage jk:at score.d set value "the_nether"
-$execute as @s[scores={jkat.home.d.$(n)=1}] run data modify storage jk:at score.d set value "the_end"
-$execute as @s[scores={jkat.home.d.$(n)=-1..1}] run function jkat:trigger/run/home/set/2 with storage jk:at score
+# 旧位置
+$execute as @s[scores={jkat.home.d.$(n)=-1..}] store result storage jk:at score.id int 1 run scoreboard players get @s jkat.home.d.$(n)
+$execute as @s[scores={jkat.home.d.$(n)=-1..}] run function jkat:trigger/dim/load with storage jk:at score
+$execute as @s[scores={jkat.home.d.$(n)=-1..}] run data modify storage jk:at score.d set from storage jk:at dim.d
+$execute as @s[scores={jkat.home.d.$(n)=-1..}] run function jkat:trigger/run/home/set/2 with storage jk:at score
 
-$execute if dimension overworld run scoreboard players set @s jkat.home.d.$(n) 0
-$execute if dimension the_nether run scoreboard players set @s jkat.home.d.$(n) -1
-$execute if dimension the_end run scoreboard players set @s jkat.home.d.$(n) 1
+function jkat:trigger/dim/self
+$scoreboard players operation @s jkat.home.d.$(n) = #dim.id jkat.int
 $execute store result score @s jkat.home.x.$(n) run data get entity @s Pos[0] 1
 $execute store result score @s jkat.home.y.$(n) run data get entity @s Pos[1] 1
 $execute store result score @s jkat.home.z.$(n) run data get entity @s Pos[2] 1

@@ -22,7 +22,6 @@ scoreboard objectives add jkat.last.z dummy ""
 scoreboard objectives add jkat.last.rx dummy ""
 scoreboard objectives add jkat.last.ry dummy ""
 
-scoreboard objectives add jkat.death.d dummy ""
 scoreboard objectives add jkat.death.x dummy ""
 scoreboard objectives add jkat.death.y dummy ""
 scoreboard objectives add jkat.death.z dummy ""

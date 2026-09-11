@@ -1,9 +1,7 @@
 gamerule respawn_radius 0
 setworldspawn ~ ~ ~ ~ ~
 
-execute if dimension overworld run data modify storage jk:at spawn.d set value overworld
-execute if dimension the_nether run data modify storage jk:at spawn.d set value the_nether
-execute if dimension the_end run data modify storage jk:at spawn.d set value the_end
+data modify storage jk:at spawn.d set from entity @s Dimension
 execute store result storage jk:at spawn.x int 1 run data get entity @s Pos[0] 1
 execute store result storage jk:at spawn.y int 1 run data get entity @s Pos[1] 1
 execute store result storage jk:at spawn.z int 1 run data get entity @s Pos[2] 1

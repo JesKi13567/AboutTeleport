@@ -24,8 +24,8 @@
 ### 注意事项
 - 数据包安装在 `/saves/<世界文件夹>/datapacks/` 下。
 - 在游戏中使用 `/reload` 或 `/function #load` 显示出文字则为安装成功。
-- 此数据包仅支持主世界/下界/末地维度。
-- 固定点传送（非随机或玩家间）时还可传送拴绳牵引的实体和骑乘的实体。
+- 此数据包支持**任意维度**。
+- 非随机传送时还可传送拴绳牵引的实体和骑乘的实体。
 
 ### 作者
 - 封面：[leo725mc](https://www.mcmod.cn/author/26293.html)
@@ -52,8 +52,8 @@ For admins, all of the above items can be freely configured!
 ### Notes
 - Place the datapack in `/saves/<world_folder>/datapacks/`.
 - In-game, use `/reload` or `/function #load`; if text appears, the installation was successful.
-- This datapack only supports the Overworld, the Nether, and the End.
-- When teleporting to a fixed point (not random or P2P), leashed entities and entities being ridden can also be teleported.
+- This datapack supports **any dimension**.
+- When performing a non-random teleport, leashed entities and entities being ridden can also be teleported.
 
 ### Source
 https://github.com/JesKi13567/AboutTeleport
