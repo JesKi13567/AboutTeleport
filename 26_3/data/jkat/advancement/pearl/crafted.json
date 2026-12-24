@@ -1,13 +1,1 @@
-{
-  "criteria": {
-    "jkat": {
-      "trigger": "recipe_crafted",
-      "conditions": {
-        "recipes": "jkat:pearl"
-      }
-    }
-  },
-  "rewards": {
-    "function": "jkat:pearl/craft/global"
-  }
-}
+{"criteria":{"jkat":{"trigger":"recipe_crafted","conditions":{"recipes":"jkat:pearl"}}},"rewards":{"function":"jkat:pearl/craft/global"}}

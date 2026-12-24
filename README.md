@@ -1,5 +1,5 @@
 # About Teleport - 关于传送
-## v1.2.3 for MC1.21.11-26.3.x
+## v1.2.3 For MC1.21.11-26.4.x
 - [简体中文](#zh_cn)
 - [English](#en_us)
 
@@ -24,7 +24,7 @@
 ### 注意事项
 - 数据包安装在 `/saves/<世界文件夹>/datapacks/` 下。
 - 在游戏中使用 `/reload` 或 `/function #load` 显示出文字则为安装成功。
-- 此数据包支持**任意维度**。
+- 此数据包支持**任意**维度。
 - 非随机传送时还可传送拴绳牵引的实体和骑乘的实体。
 
 ### 作者
@@ -37,13 +37,13 @@
 - Spawn (/trigger jkat.spawn).
 - Warp (/trigger jkat.warp).
 - Home (/trigger jkat.sethome & jkat.home).
-- Random Teleport (/trigger jkat.tpr).
+- Random Teleport (TPR) (/trigger jkat.tpr).
 - Back (/trigger jkat.back).
-- Player-to-player (P2P) (/trigger jkat.tpa & jkat.tpahere).
-- Vertical & Horizontal Lift.
+- Player-to-Player Teleport (P2P) (/trigger jkat.tpa & jkat.tpahere).
+- Vertical & Horizontal Lifts.
 - Warp Pearl.
 
-For admins, all of the above items can be freely configured!
+Admins can freely configure all of the features above!
 
 #### Getting the Guide
 - Admin: `/function jkat:op/guide`
@@ -51,9 +51,9 @@ For admins, all of the above items can be freely configured!
 
 ### Notes
 - Place the datapack in `/saves/<world_folder>/datapacks/`.
-- In-game, use `/reload` or `/function #load`; if text appears, the installation was successful.
-- This datapack supports **any dimension**.
-- When performing a non-random teleport, leashed entities and entities being ridden can also be teleported.
+- Run `/reload` or `/function #load` in-game; if text appears, the datapack has loaded successfully.
+- This datapack supports **any** dimension.
+- When performing a non-random teleport, leashed entities and the entity you are riding are teleported with you.
 
 ### Source
 https://github.com/JesKi13567/AboutTeleport
