@@ -24,6 +24,8 @@ execute as @s[scores={jkat.admin.trigger=20}] run function jkat:op/panel/switche
 execute as @s[scores={jkat.admin.trigger=21}] run function jkat:op/panel/switcher {id: 'lift_v'}
 execute as @s[scores={jkat.admin.trigger=22}] run function jkat:op/panel/switcher {id: 'lift_h'}
 execute as @s[scores={jkat.admin.trigger=23}] run function jkat:op/panel/switcher {id: 'lift_sound'}
+execute as @s[scores={jkat.admin.trigger=24}] run function jkat:op/panel/switcher {id: 'tpr.other'}
+execute as @s[scores={jkat.admin.trigger=25}] run function jkat:op/panel/switcher {id: 'home.other'}
 
 execute as @s[scores={jkat.admin.trigger=31}] run function jkat:op/panel/switcher {id: 'pearl'}
 
